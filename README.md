@@ -3,6 +3,8 @@
 This project contains the analysis files for a pit temperature- STP sensor comparison, for the 2026 Youth Watershed Ambassadors snow temperature project at Mores Creek Summit. The goal of the project is to assess sensor error in dry snow.
 
 
+pip install -r requirements.txt
+
 
 Run scripts from the repo's top folder (YWA-SnowTemp).
 
