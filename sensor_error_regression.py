@@ -2,19 +2,19 @@
 """
 Created on Fri Oct  2 15:04:37 2026
 
-02_eda.py
+sensor_error_regression.py
 
 This script separates pit-sensor pairs into wet and dry pairs, then visualizes paired temperature profiles for 
 the wet and dry categories. It regresses dry-pit sensor error on pit temperature & it resamples pit-sensor pairs by whole 
 pits to preserve dependence, using a clustered bootstrap to generate a slope confidence interval. 
 
-Requires data_prep.py
+Requires beaded_data_prep.py
 
 @author: cmfho 
 Christa Howarth, with assistance from Claude AI chatbot
 """
 
-from data_prep import pit_all, pit_times, df_filtered, depths, matched_timestamps, temps_snowmask_only
+from beaded_data_prep import pit_all, pit_times, df_filtered, depths, matched_timestamps, temps_snowmask_only
 
 import pandas as pd
 import numpy as np

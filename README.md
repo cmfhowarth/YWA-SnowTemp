@@ -4,6 +4,10 @@ This project contains the analysis files for a pit temperature- STP sensor compa
 
 
 
+Run scripts from the repo's top folder (YWA-SnowTemp).
+
+
+
 The two following python scripts are examples of analysis that could be performed on the pit-STP comparisons:
 
 

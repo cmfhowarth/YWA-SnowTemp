@@ -2,7 +2,7 @@
 """
 Created on Fri Oct  2 10:30:34 2026
 
-data_prep.py
+beaded_data_prep.py
 
 This script reads in 20260608_Brundage_15Min.dat and Coleman Kane's snowpit data from the 24-25 and 25-26 winter season at Brundage Weather Station.
 Prepares for viewing and analysis.
